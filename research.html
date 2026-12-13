@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vulnerability Research — Destawell</title>
+<meta name="description" content="CVEs and GitHub Security Advisories credited to Destawell research, including CVE-2026-86046 and GHSA-9j7g-927p-52q9.">
+<meta name="author" content="Destawell">
+<meta name="theme-color" content="#060808">
+<link rel="canonical" href="https://destawell.xyz/research.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Destawell">
+<meta property="og:title" content="Vulnerability Research — Destawell">
+<meta property="og:description" content="CVEs and GitHub Security Advisories credited to Destawell research, including CVE-2026-86046 and GHSA-9j7g-927p-52q9.">
+<meta property="og:url" content="https://destawell.xyz/research.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href="index.html" aria-label="Destawell home"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2 28 7v9c0 7-5 11.500-12 14C9 27.500 4 23 4 16V7z" stroke="#b8ff3d" stroke-width="1.800"/><path d="M11 10h5.500a6 6 0 0 1 0 12H11z" stroke="#e8eee9" stroke-width="2.200" stroke-linejoin="round"/></svg><span>DESTAWELL<small>SEC·RESEARCH</small></span></a>
+    <nav class="nav" id="nav" aria-label="Main"><a href="index.html"><i>01/</i>Home</a><a href="team.html"><i>02/</i>Team</a><a href="research.html" aria-current="page"><i>03/</i>Research</a><a href="recognition.html"><i>04/</i>Recognition</a><a href="tools.html"><i>05/</i>Tools</a><a href="contact.html"><i>06/</i>Contact</a></nav>
+    <div class="hdr__tools">
+      <button class="kbtn js-pal" type="button" aria-label="Open quick navigation">Search <kbd>Ctrl K</kbd></button>
+      <button class="burger" type="button" aria-label="Toggle menu" aria-controls="nav" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="ph" data-ghost="Research">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">~</a><span>/</span><b>research</b></div>
+    <h1 data-scramble="Vulnerability research">Vulnerability research</h1>
+    <p class="lead">Advisories and CVEs credited to Destawell research, reported through responsible disclosure.</p>
+  </div>
+</section>
+<section class="sec sec--tight">
+  <div class="wrap">
+    <div class="stats rv" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+      <div class="stat" style="border-bottom:0"><div class="stat__n"><span data-count="1">1</span></div><div class="stat__l">CVE</div></div>
+      <div class="stat" style="border-bottom:0"><div class="stat__n"><span data-count="4">4</span><em>×</em></div><div class="stat__l">GHSA — GitHub Security Advisories</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:32px">
+  <div class="wrap">
+    <div class="sec__head" style="margin-bottom:26px">
+      <div><span class="eyebrow">Advisories</span><h2 class="h2">Selected findings.</h2></div>
+      <span class="mono" style="color:var(--dim);font-size:12.5px">showing <b id="adv-count" class="acc">3</b></span>
+    </div>
+    <div class="filters" role="group" aria-label="Filter advisories">
+      <button class="fbtn" type="button" data-f="all" aria-pressed="true">All</button>
+      <button class="fbtn" type="button" data-f="cve" aria-pressed="false">CVE</button>
+      <button class="fbtn" type="button" data-f="ghsa" aria-pressed="false">GHSA</button>
+      <button class="fbtn" type="button" data-f="rce" aria-pressed="false">Code execution</button>
+    </div>
+
+    <article class="adv rv" data-type="cve" style="--sev:var(--acc)">
+      <div>
+        <div class="adv__id">CVE-2026-86046</div>
+        <p class="adv__t"><b>Path Traversal</b> in termux-sync</p>
+        <div class="tags"><span class="tag tag--acc">CVE</span><span class="tag">Path Traversal</span><span class="tag">termux-sync</span></div>
+      </div>
+      <a class="btn btn--ghost btn--sm" href="https://www.cve.org/CVERecord?id=CVE-2026-86046" target="_blank" rel="noopener noreferrer">CVE record <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </article>
+
+    <article class="adv rv" data-type="ghsa rce" style="--sev:var(--hot)">
+      <div>
+        <div class="adv__id">GHSA-9j7g-927p-52q9</div>
+        <p class="adv__t"><b>Unauthenticated Remote Code Execution (RCE)</b> in the miflasher web GUI</p>
+        <div class="tags"><span class="tag tag--hot">GHSA</span><span class="tag">Unauthenticated RCE</span><span class="tag">miflasher</span></div>
+      </div>
+      <a class="btn btn--ghost btn--sm" href="https://github.com/advisories/GHSA-9j7g-927p-52q9" target="_blank" rel="noopener noreferrer">Advisory <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </article>
+
+    <article class="adv rv" data-type="ghsa rce" style="--sev:var(--cy)">
+      <div>
+        <div class="adv__id">GitHub Advisory — Merlin</div>
+        <p class="adv__t"><b>OS Command Injection</b> in Merlin · November 2026</p>
+        <div class="tags"><span class="tag tag--cy">GitHub Advisory</span><span class="tag">OS Command Injection</span><span class="tag">Nov 2026</span></div>
+      </div>
+      <a class="btn btn--ghost btn--sm" href="https://github.com/advisories" target="_blank" rel="noopener noreferrer">GitHub advisories <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </article>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec__head"><div><span class="eyebrow">Process</span><h2 class="h2 rv">Responsible disclosure, start to finish.</h2></div></div>
+    <ol class="steps rv">
+      <li><h4>Discover</h4><p>Identify the weakness during research or testing.</p></li>
+      <li><h4>Verify</h4><p>Confirm impact with a minimal proof of concept.</p></li>
+      <li><h4>Report</h4><p>Privately notify the maintainer, vendor or program.</p></li>
+      <li><h4>Publish</h4><p>Release the advisory once a fix is available.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <div class="cta rv">
+      <span class="eyebrow">Get in touch</span>
+      <h2 style="margin-top:16px">Have a target that needs a closer look?</h2>
+      <p>Reach out for mobile penetration testing, AI red teaming or coordinated vulnerability disclosure.</p>
+      <div class="hero__cta">
+        <a class="btn btn--pri" href="contact.html">Contact Destawell <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn--ghost" href="https://github.com/NiranjMahaswar" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.500 11.500 0 0 1 6 0c2.300-1.500 3.300-1.200 3.300-1.200.600 1.700.200 2.900.100 3.200.800.800 1.200 1.900 1.200 3.200 0 4.600-2.800 5.600-5.500 5.900.400.400.800 1.100.800 2.200v3.300c0 .300.200.700.800.600A12 12 0 0 0 12 .5z"/></svg> GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__g">
+      <div>
+        <a class="brand" href="index.html"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2 28 7v9c0 7-5 11.500-12 14C9 27.500 4 23 4 16V7z" stroke="#b8ff3d" stroke-width="1.800"/><path d="M11 10h5.500a6 6 0 0 1 0 12H11z" stroke="#e8eee9" stroke-width="2.200" stroke-linejoin="round"/></svg><span>DESTAWELL<small>SEC·RESEARCH</small></span></a>
+        <p class="ftr__p">Independent, boutique security research organization. Kerala, India — working remotely since April 2026.</p>
+      </div>
+      <div><h5>Site</h5><ul><li><a href="index.html">Home</a></li><li><a href="team.html">Team</a></li><li><a href="research.html">Research</a></li><li><a href="recognition.html">Recognition</a></li><li><a href="tools.html">Tools</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h5>Elsewhere</h5><ul>
+        <li><a href="https://github.com/NiranjMahaswar" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.instagram.com/_niranj_mahaswar_/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://bugcrowd.com" target="_blank" rel="noopener noreferrer">Bugcrowd</a></li>
+      </ul></div>
+      <div><h5>Contact</h5><ul>
+        <li><a class="js-mail " data-u="admin" data-d="destawell.xyz" title="Click to open your mail app">admin [at] destawell [dot] xyz</a></li>
+        <li>Kerala, India (Remote)</li>
+        <li class="mono" id="clock">IST</li>
+      </ul></div>
+    </div>
+    <div class="ftr__b"><span>© <span id="yr">2026</span> Destawell. All rights reserved.</span><span>Security Research &amp; Offensive Operations</span></div>
+  </div>
+</footer>
+
+<div class="pal" id="pal" role="dialog" aria-modal="true" aria-label="Quick navigation">
+  <div class="pal__box">
+    <input type="text" placeholder="Jump to…" aria-label="Search pages" autocomplete="off" spellcheck="false">
+    <ul></ul>
+    <div class="pal__hint"><span>↑↓ move</span><span>↵ open</span><span>esc close</span></div>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
